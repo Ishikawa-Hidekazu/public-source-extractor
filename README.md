@@ -48,6 +48,16 @@ important claims still need checking against the original source.
 Reading a sample is not installation or extraction success. To try your own
 public URL, continue below; provider errors remain separate outcomes.
 
+**Example: two incidents on one status page.** A fictional service’s May 3 notice says
+it found no customer data exposure in the May 3 incident. Its May 9 notice says
+the service is still investigating a different incident. The extractor returns
+`ok: true` and summarizes the page as “No customer data was exposed.”
+
+**What you can report:** Customer impact from the May 9 incident is still unknown.
+The May 3 finding applies only to the earlier incident. Before updating your report,
+open the publisher’s notice for the May 9 incident and check its latest dated statement
+about customer impact. The fetch time tells you when the extractor read the page.
+
 ## Install
 
 Public Source Extractor requires Python 3.11 or newer.
