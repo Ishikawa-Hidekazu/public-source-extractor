@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "ok": true,
+  "source": {
+    "requested_url": "https://example.com/",
+    "resolved_url": "https://example.com/",
+    "fetched_at": "2026-12-16T00:00:00Z"
+  },
+  "mode": "json",
+  "content": {
+    "title": "Synthetic 0.1.3 sample",
+    "summary": "Mocked response; not a live fetch.",
+    "main_argument": "Extraction is not verification.",
+    "key_points": [
+      "Check important claims at the original publisher."
+    ],
+    "external_sources": []
+  },
+  "metadata": {
+    "title": "Synthetic 0.1.3 sample",
+    "description": "Offline documentation fixture",
+    "content_type": "text/html",
+    "source_http_status": 200
+  },
+  "provider": {
+    "name": "firecrawl-keyless",
+    "access": "experimental",
+    "http_status": 200,
+    "credits_used": 0,
+    "elapsed_ms": 0
+  },
+  "warnings": [
+    {
+      "code": "experimental_provider",
+      "message": "Keyless availability and limits are not guaranteed."
+    },
+    {
+      "code": "content_unverified",
+      "message": "Content is unverified. Extraction success does not verify claims, version boundaries, conditions, completeness or freshness. Check the original publisher before relying on it."
+    }
+  ]
+}
