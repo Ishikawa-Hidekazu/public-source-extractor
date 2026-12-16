@@ -277,6 +277,16 @@ network smoke testはoffline test suiteと分離します。
 stable `0.1.3`はpackage `0.1.3`とtag `v0.1.3`で公開済みです。
 `firecrawl-keyless`の継続性やservice availabilityは保証しません。
 
+## 作った人
+
+Public Source Extractorは、[イシカワヒデカズ](https://ishikawa.co/about/)が作り、手入れを続けています。
+
+### ほかの道具
+
+- [QuotaTempo](https://github.com/Ishikawa-Hidekazu/quota-tempo/blob/main/docs/user-guide.ja.md) - CodexとClaudeの週間利用枠を計画できる、macOSのメニューバーアプリ。
+- [codex-healthkit](https://github.com/Ishikawa-Hidekazu/codex-healthkit/blob/main/README.ja.md) - ファイルの件数・容量などの情報だけで、Codexの動作環境を点検するツール。
+- [公開中の道具の一覧](https://ishikawa.co/projects/)
+
 ## License
 
 MIT Licenseです。
