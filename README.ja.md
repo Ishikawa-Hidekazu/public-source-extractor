@@ -35,6 +35,10 @@ Public Source Extractorは、公開URL 1件、credential探索なし、public-on
 
 ## インストール前に出力を読む
 
+現行0.1.3の[模擬Markdown見本](examples/example-report-0.1.3.md)と[模擬JSON見本](examples/example-report-0.1.3.json)も確認できます。提供元の応答だけを模擬したもので、実際の取得ではありません。JSONの`warnings`に`content_unverified`、Markdownの冒頭に`content_verification: "unverified"`と注意書きが入ります。重要な記述は原典で確認してください。
+
+以下は未検証表示を追加する前の形式の歴史資料として、そのまま保存しています。
+
 [Markdown見本](examples/example-report.md)と[JSON見本](examples/example-report.json)は、
 ブラウザだけで読めます。読むためのcloneやPythonの導入、抽出providerへの通信は不要です。
 ファイルの閲覧リクエストはGitHubへ送られます。
@@ -155,10 +159,10 @@ python3 -m json.tool report.json
 provider境界、`.warnings`には未検証の注意が残ります。推論title/summaryは`.content`です。
 重要な主張は元の発信元で確認し、保存fileの再読を再取得や事実確認と混同しません。
 
-以下の警告は`0.1.2`と開発版（`main`）で出力されます。旧版の`0.1.1`では出力されません。
+以下の警告は`0.1.2`以降（現行`0.1.3`を含む）と開発版（`main`）で出力されます。旧版の`0.1.1`では出力されません。
 どの版でも、重要な内容は元の発信元で確認してください。
 
-`0.1.2`と`main`のJSON成功出力には`content_unverified`警告が常に入ります。Markdownはfront matterの
+`0.1.2`以降（`0.1.3`を含む）のJSON成功出力には`content_unverified`警告が常に入ります。Markdownはfront matterの
 `content_verification: "unverified"`と本文冒頭の注意書きで未検証と明示します。
 `ok: true`と終了コード0は抽出処理の完了であり、主張・影響版の境界・条件・網羅性・鮮度の
 検証済みを意味しません。例えば「8.2.35より前」と「8.2.35以前」では対象に含む版が違います。

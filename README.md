@@ -38,6 +38,10 @@ Public Source Extractor is intentionally narrower: one public URL, no credential
 
 ## Preview output before installing
 
+Open the current 0.1.3 [mocked Markdown sample](examples/example-report-0.1.3.md) or [mocked JSON sample](examples/example-report-0.1.3.json). These use a synthetic provider response, not a live fetch. JSON warnings include `content_unverified`; Markdown includes `content_verification: "unverified"` and a visible notice. Check important claims at the original publisher.
+
+The following historical fixtures predate that notice and remain unchanged for comparison:
+
 Open the [Markdown sample](examples/example-report.md) or
 [JSON sample](examples/example-report.json) in your browser. Reading them needs
 no clone, Python installation, or extraction-provider request; GitHub serves the files.
@@ -176,11 +180,11 @@ boundary, and `.warnings` includes the unverified-content notice. Inferred
 title and summary live under `.content`; verify important claims against the
 original publisher. A local re-read does not refresh the page or verify it.
 
-The warnings below are available in `0.1.2` and on the development branch
+The warnings below are available from `0.1.2` onward (including current `0.1.3`) and on the development branch
 (`main`). The older `0.1.1` package does not emit them. Apply the same source
 checks to output from every version.
 
-In `0.1.2` and on `main`, every JSON success includes a `content_unverified` warning. Markdown output
+From `0.1.2` onward (including `0.1.3`), every JSON success includes a `content_unverified` warning. Markdown output
 includes `content_verification: "unverified"` in front matter and a visible notice
 before the provider content. `ok: true` and exit code 0 mean extraction completed,
 not that the source's claims, version boundaries, conditions, coverage or freshness

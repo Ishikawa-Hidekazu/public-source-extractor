@@ -37,8 +37,8 @@ body:
     id: version
     attributes:
       label: Public Source Extractor version
-      description: Copy only the version number, not a full command transcript.
-      placeholder: 0.1.0
+      description: Enter the version number, or unknown if the command could not start. Do not paste a transcript or private path.
+      placeholder: 0.1.3 or unknown
     validations:
       required: true
   - type: input
